@@ -1,0 +1,4 @@
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Workshop\Null Operations\obj\Debug\net9.0\Task_2.GeneratedMSBuildEditorConfig.editorconfig
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Workshop\Null Operations\obj\Debug\net9.0\Task_2.AssemblyInfoInputs.cache
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Workshop\Null Operations\obj\Debug\net9.0\Task_2.AssemblyInfo.cs
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Workshop\Null Operations\obj\Debug\net9.0\Task_2.csproj.CoreCompileInputs.cache
